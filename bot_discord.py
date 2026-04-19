@@ -8,7 +8,8 @@ from datetime import datetime
 # ============================================================
 # CONFIGURATION — modifie ces valeurs
 # ============================================================
-TOKEN = "MTQ5NTUxNzM0NjU5MTQwODIzOQ.GT8mWH.3FgR-Wx8VJzkA3FBNGDb-4CNqqDQka9RtXWEIY
+import os
+TOKEN = os.environ.get("TOKEN")
 "
 SALON_ALERTES_ID = 1495516502508699910       # Clic droit sur #alertes-deals → Copier l'ID
 SALON_MARGE_ID =1495516705818935317        # Clic droit sur #calculs-marge → Copier l'ID
